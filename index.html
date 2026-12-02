@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasp 개인정보처리방침</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { font-size: 1.6rem; border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Nasp 개인정보처리방침</h1>
+  <p><strong>시행일자:</strong> 2026년 12월 2일</p>
+  <p>본 개인정보처리방침은 <strong>Nasp - NAS 스트리밍 &amp; 영상 폴더 관리</strong>(패키지명: <code>com.nasp.player</code>, 이하 "앱")가 사용자의 정보를 어떻게 취급하고 보호하는지 설명합니다.</p>
+
+  <h2>1. 개인정보의 수집 및 외부 전송 여부</h2>
+  <p>본 앱은 회원가입을 요구하지 않으며, 개발자 또는 제3자의 외부 서버로 어떠한 개인정보나 기기 사용 데이터도 수집, 저장, 전송, 공유하지 않습니다.</p>
+
+  <h2>2. 기기 내 로컬 데이터 처리 및 보안</h2>
+  <p>앱의 핵심 기능인 개인 NAS(SMB/WebDAV) 연결 및 영상 스트리밍을 위해 사용자가 직접 입력한 정보는 오직 사용자 기기 내부에만 저장됩니다.</p>
+  <ul>
+    <li><strong>NAS 접속 정보(서버 주소, 포트, 사용자 아이디 및 비밀번호):</strong> 사용자 기기의 보안 영역인 Android Keystore(AES-256-GCM 암호화)를 통해 암호화되어 로컬에만 보관되며, 사용자가 지정한 개인 NAS 서버와의 직접 통신 외에는 어떠한 곳으로도 전송되지 않습니다.</li>
+    <li><strong>Wi-Fi 네트워크 상태(SSID) 확인:</strong> 내부망과 외부망 접속 경로를 자동으로 전환하기 위해 기기의 현재 Wi-Fi 연결 상태 및 SSID를 기기 메모리 내에서 일시적으로 확인하며, 해당 정보는 외부로 기록되거나 전송되지 않습니다.</li>
+    <li><strong>앱 설정 및 재생 기록:</strong> 재생 위치, 화면 표시 옵션 등 앱 설정값은 기기 내부 저장소(DataStore)에만 저장되며 앱 삭제 시 즉시 파기됩니다.</li>
+  </ul>
+
+  <h2>3. 제3자 제공 및 외부 SDK</h2>
+  <p>본 앱은 사용자 데이터를 제3자에게 판매, 대여 또는 공유하지 않으며, 맞춤형 광고 SDK나 외부 사용자 행동 분석 추적 도구를 포함하지 않습니다.</p>
+
+  <h2>4. 이용자의 권리 및 데이터 삭제 방법</h2>
+  <p>사용자는 언제든지 앱 내 설정 메뉴에서 등록된 NAS 서버 프로필을 삭제하거나, 기기 설정에서 앱 데이터 삭제 및 앱 제거를 수행함으로써 기기에 저장된 모든 정보를 영구적으로 삭제할 수 있습니다.</p>
+
+  <h2>5. 개인정보 보호책임자 및 문의처</h2>
+  <p>본 개인정보처리방침이나 앱의 데이터 처리 방식에 관한 문의 사항은 아래 연락처로 문의해 주시기 바랍니다.</p>
+  <ul>
+    <li><strong>앱 이름:</strong> Nasp - NAS 스트리밍 &amp; 영상 폴더 관리</li>
+    <li><strong>문의 이메일:</strong> nasp.apps@gmail.com</li>
+  </ul>
+</body>
+</html>
